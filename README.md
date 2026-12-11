@@ -11,6 +11,15 @@ Requirements
 
 Install them with: pip install pandas matplotlib scikit-learn
 
+
+## Project Structure
+
+```
+model.ipynb
+README.md
+
+```
+
 ## Future Improvements 
 - Try other models (Random Forest) and compare the results
 - Add more features
