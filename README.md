@@ -13,6 +13,7 @@ Each row is a student.
 |attendance_percent| Percentage of attendance |
 |previous_score| Score on previous exam |
 |sleep_hours|Average hours of sleep|
+|exam_score| Final exam score|
 
 ## Getting Started
 
