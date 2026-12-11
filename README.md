@@ -9,8 +9,10 @@ Each row is a student.
 
 |Column| Description |
 |---|---|
-|study_hours| Time spent studying |
-|||
+|study_hours| Hours spent studying |
+|attendance_percent| Percentage of attendance |
+|previous_score| Score on previous exam |
+|sleep_hours|Average hours of sleep|
 
 ## Getting Started
 
