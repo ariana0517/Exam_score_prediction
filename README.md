@@ -9,7 +9,7 @@ Requirements
 - matplotlib
 - scikit-learn
 
-Install them with: pip install pandas matplotlib scikit-learn
+Install them with: ```pip install pandas matplotlib scikit-learn```
 
 ## Approach
 - Explore the data
