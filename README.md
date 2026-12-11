@@ -1,6 +1,9 @@
 ## Exam Score Prediction
 Predicting exam scores based on past performances and study habits using machine learning in Python
 
+## Overview 
+This project explores how factors such as sleep hours, study hours and past performance relate to exam results.
+
 ## Getting Started
 
 Requirements 
@@ -14,8 +17,8 @@ Install them with:
 ``` pip install pandas matplotlib scikit-learn ```
 
 ## Approach
-- Explore the data
-- Split the data: 80% for training,20% for testing,random_state = 42 
+- Exploratory Data Analysis
+- Split the data: 80% for training, 20% for testing, random_state = 42 
 - Train a model
 - Evaluate: Measure performance on unseen data
 
