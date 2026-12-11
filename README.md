@@ -9,7 +9,9 @@ Requirements
 - matplotlib
 - scikit-learn
 
-Install them with: ```pip install pandas matplotlib scikit-learn```
+Install them with: 
+
+``` pip install pandas matplotlib scikit-learn ```
 
 ## Approach
 - Explore the data
@@ -20,9 +22,9 @@ Install them with: ```pip install pandas matplotlib scikit-learn```
 ## Project Structure
 
 ```
-model.ipynb
-README.md
-student_performance_messy.csv
+├ model.ipynb
+├ README.md
+├ student_performance_messy.csv
 ```
 
 ## Future Improvements 
