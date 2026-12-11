@@ -9,7 +9,7 @@ Each row is a student.
 
 |Column| Description |
 |---|---|
-|||
+|study_hours| Time spent studying |
 |||
 
 ## Getting Started
