@@ -15,6 +15,8 @@ Each row is a student. The columns used are:
 |sleep_hours|Average hours of sleep|
 |exam_score| Final exam score|
 
+Source: Practice dataset shared by the Instagram page Python Hubb
+
 ## Getting Started
 
 Requirements 
