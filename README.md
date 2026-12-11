@@ -4,6 +4,14 @@ Predicting exam scores based on past performances and study habits using machine
 ## Overview 
 This project explores how factors such as sleep hours, study hours and past performance relate to exam results.
 
+## Dataset
+Each row is a student. 
+
+|Column| Description |
+|---|---|
+|||
+|||
+
 ## Getting Started
 
 Requirements 
