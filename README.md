@@ -1,4 +1,4 @@
-## Exam Score Prediction
+### Exam Score Prediction
 Predicting exam scores based on past performances and study habits using machine learning in Python
 
 ## Getting Started
