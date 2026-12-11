@@ -29,6 +29,15 @@ Install them with:
 
 ``` pip install pandas matplotlib scikit-learn ```
 
+Running the Project
+
+```
+git clone https://github.com/ariana0517/Exam_score_prediction.git
+cd Exam_score_prediction
+
+
+```
+
 ## Approach
 - Exploratory Data Analysis
 - Split the data: 80% for training, 20% for testing, random_state = 42 
