@@ -34,7 +34,7 @@ Running the Project
 ```
 git clone https://github.com/ariana0517/Exam_score_prediction.git
 cd Exam_score_prediction
-
+jupyter notebook model.ipynb
 
 ```
 
